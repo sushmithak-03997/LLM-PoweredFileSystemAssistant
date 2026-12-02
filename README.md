@@ -20,7 +20,6 @@ User ──► FileAssistant (agent loop) ◄──► LLM (Anthropic / OpenAI /
 | `requirements.txt` | [`requirements.txt`](requirements.txt) |
 | Tests (88, fully offline) | [`tests/`](tests) |
 | Offline fallback engine (no API key needed) | [`mock_provider.py`](mock_provider.py) |
-| Scripted demo for the video | [`demo.py`](demo.py), script in [`docs/DEMO_VIDEO_GUIDE.md`](docs/DEMO_VIDEO_GUIDE.md) |
 | Docker + CI | `Dockerfile`, `docker-compose.yml`, `.github/workflows/ci.yml` |
 
 ## Setup
@@ -108,7 +107,7 @@ Every failure has the same shape and tools never raise:
 pytest -v          # 88 tests, no network or API key needed
 flake8 .
 ```
-
+## Video Url: https://drive.google.com/drive/folders/175wgQZD6R-SjCOAj17dkEQCeK25ICjgq?usp=drive_link
 ## Docker
 
 ```bash
