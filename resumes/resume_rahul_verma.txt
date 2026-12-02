@@ -1,0 +1,21 @@
+RAHUL VERMA
+Java Developer
+rahul.verma@example.com | +91 555 0105 | Pune, India
+
+SUMMARY
+Java developer with 4 years of experience building enterprise services with Spring Boot and relational databases.
+
+SKILLS
+Java, Spring Boot, Hibernate, MySQL, Kafka, Maven, JUnit
+
+EXPERIENCE
+Java Developer - Meridian Insurance Tech (2022 - Present)
+  * Developed claims-processing services in Spring Boot serving 1M policyholders.
+  * Integrated Kafka event streams to decouple billing and notifications.
+  * Wrote small Python scripts for log analysis (beginner level).
+
+Associate Software Engineer - TechBridge (2020 - 2022)
+  * Maintained legacy Java 8 modules and improved unit test coverage from 35% to 70%.
+
+EDUCATION
+B.Tech Information Technology, Savitribai Phule Pune University, 2020

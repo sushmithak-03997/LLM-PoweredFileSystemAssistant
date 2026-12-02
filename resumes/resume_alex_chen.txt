@@ -1,0 +1,21 @@
+ALEX CHEN
+Frontend Engineer
+alex.chen@example.com | +1 555 0103 | Seattle, WA
+
+SUMMARY
+Frontend engineer with 6 years of experience crafting accessible, high-performance web apps with React and TypeScript.
+
+SKILLS
+JavaScript, TypeScript, React, Next.js, CSS, Jest, Figma
+
+EXPERIENCE
+Frontend Engineer - Cascade Commerce (2020 - Present)
+  * Led the rebuild of the checkout flow in React, lifting conversion by 12%.
+  * Introduced a shared component library used by 6 product teams.
+  * Improved Lighthouse performance score from 58 to 94.
+
+Web Developer - PixelForge Studio (2018 - 2020)
+  * Delivered 20+ client websites using JavaScript, HTML and SCSS.
+
+EDUCATION
+B.A. Interactive Media, University of Washington, 2018

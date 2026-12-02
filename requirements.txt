@@ -1,0 +1,13 @@
+# Document parsing (Part A)
+pypdf>=4.0
+python-docx>=1.1
+
+# LLM providers (Part B) - install only the ones you use; the offline mock engine needs neither
+anthropic>=0.40
+openai>=1.50
+
+# Config + sample data + tests
+python-dotenv>=1.0
+reportlab>=4.0
+pytest>=8.0
+flake8>=7.0

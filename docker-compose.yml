@@ -1,0 +1,26 @@
+# Usage:
+#   docker compose run --rm assistant                          # interactive chat
+#   docker compose run --rm assistant "List the PDF files"     # one-shot
+#   docker compose --profile demo run --rm demo                # scripted demo
+# API keys are read from your shell or from a .env file next to this file.
+# With no key set, the assistant falls back to the offline mock engine.
+services:
+  assistant:
+    build: .
+    image: resume-file-assistant:latest
+    stdin_open: true
+    tty: true
+    environment:
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      GROQ_API_KEY: ${GROQ_API_KEY:-}
+    volumes:
+      - ./resumes:/app/resumes:ro
+      - ./output:/app/output
+
+  demo:
+    extends:
+      service: assistant
+    profiles: ["demo"]
+    entrypoint: ["python", "demo.py"]
+    command: ["--auto"]

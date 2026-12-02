@@ -1,0 +1,20 @@
+ANANYA IYER
+QA Automation Engineer
+ananya.iyer@example.com | +91 555 0108 | Chennai, India
+
+SUMMARY
+QA automation engineer with 5 years of experience building reliable test suites for web and API products using Python and Selenium.
+
+SKILLS
+Python, Selenium, pytest, Postman, Jenkins, SQL, API testing
+
+EXPERIENCE
+QA Automation Engineer - Orbit Fintech (2021 - Present)
+  * Built a Python and pytest framework covering 900+ UI and API tests.
+  * Reduced regression cycle from 3 days to 4 hours via parallel execution in Jenkins.
+
+QA Engineer - Zenith Software (2019 - 2021)
+  * Performed manual and exploratory testing; automated smoke tests with Selenium.
+
+EDUCATION
+B.E. Computer Science, Anna University, 2019
